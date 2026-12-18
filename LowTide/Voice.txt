@@ -1,0 +1,119 @@
+01 | 00:00–00:06 | MiniMax | 6s
+June VO: The ocean was gone. Dad’s boat was still running.
+
+02 | 00:06–00:16 | LTX | 10s
+June VO: We lost that boat twenty years ago. I was eight. This morning, Dad called the harbor office.
+
+03 | 00:16–00:22 | LTX | 6s
+Dad: Can somebody pick up my daughter from school?
+
+04 | 00:22–00:32 | MiniMax | 10s
+June: What’s her name?
+Dad: June Bell. Yellow boots.
+June: Dad, that’s me.
+
+05 | 00:32–00:38 | LTX | 6s
+June VO: I waited there until dark.
+
+06 | 00:38–00:48 | MiniMax | 10s
+June VO: I told him to stay put. He said he couldn’t. His deck was already underwater.
+
+07 | 00:48–00:54 | LTX | 6s
+June VO: I could see straight under his boat.
+
+08 | 00:54–01:04 | MiniMax | 10s
+June: Dad, what can you see?
+Dad: Red buoy. Breakwater. Water up to my knees. Who is this?
+
+09 | 01:04–01:10 | LTX | 6s
+June VO: Same buoy. Same place. Different day.
+
+10 | 01:10–01:20 | LTX | 10s
+June VO: There was nobody on deck. His tea was still slopping around in that awful brown cup.
+
+11 | 01:20–01:26 | LTX | 6s
+June VO: Mum chipped it the day they met.
+
+12 | 01:26–01:36 | MiniMax | 10s
+Dad: Hang on. I just heard somebody walking around up here.
+June: Can you hear this?
+
+13 | 01:36–01:42 | LTX | 6s
+—
+
+14 | 01:42–01:52 | LTX | 10s
+Dad: Twice. Right by my ear.
+June: Okay. I’m going to try something. Tell me if it works.
+
+15 | 01:52–01:58 | LTX | 6s
+June VO: I moved the cup.
+
+16 | 01:58–02:08 | MiniMax | 10s
+Dad: How the hell did you do that?
+June: I think we’re standing on the same boat.
+
+17 | 02:08–02:14 | LTX | 6s
+June VO: Then I saw why he sank.
+
+18 | 02:14–02:24 | LTX | 10s
+June VO: The bilge pump. Broken belt. He’d sent me to buy a spare that morning.
+
+19 | 02:24–02:30 | LTX | 6s
+June VO: I’d left it in my schoolbag.
+
+20 | 02:30–02:40 | MiniMax | 10s
+June: I’m sorry. I forgot your belt.
+Dad: Junebug?
+June: Yeah, Dad. Took you long enough.
+
+21 | 02:40–02:46 | LTX | 6s
+June VO: That’s when the horizon went white.
+
+22 | 02:46–02:56 | LTX | 10s
+Dad: Listen, love. Get off the boat.
+June: Where’s the other spare? You always bought two.
+
+23 | 02:56–03:02 | LTX | 6s
+Dad: Remember what you gave me for luck?
+
+24 | 03:02–03:12 | MiniMax | 10s
+June VO: My first pair of boots. He kept one on the boat. Mum kept the other by the door.
+
+25 | 03:12–03:18 | LTX | 6s
+June: Try it now.
+
+26 | 03:18–03:28 | MiniMax | 10s
+June VO: The pump caught. I heard him laughing for the first time in twenty years.
+
+27 | 03:28–03:34 | LTX | 6s
+June VO: I’d run too far out.
+
+28 | 03:34–03:44 | MiniMax | 10s
+Dad: June, get back on board.
+June: Dad, there’s nobody here to steer.
+Dad: You sure about that?
+
+29 | 03:44–03:50 | LTX | 6s
+June VO: The wheel turned by itself.
+
+30 | 03:50–04:00 | MiniMax | 10s
+June VO: He brought us in the way he used to. Straight between the lights, singing through his teeth.
+
+31 | 04:00–04:06 | LTX | 6s
+June VO: At the dock, the radio went dead.
+
+32 | 04:06–04:16 | LTX | 10s
+June VO: I thought I’d get a new set of memories. Twenty birthdays. A hundred stupid arguments.
+
+33 | 04:16–04:22 | MiniMax | 6s
+June VO: I still remembered waiting in the dark.
+
+34 | 04:22–04:32 | MiniMax | 10s
+June VO: Then somebody rang a bike bell. He was older than I’d ever let myself imagine.
+
+35 | 04:32–04:38 | MiniMax | 6s
+Dad: I picked you up at three. Every day after that, too.
+
+36 | 04:38–04:48 | MiniMax | 10s
+June: I don’t remember any of it.
+Dad: Well, have you got time for twenty years of stories?

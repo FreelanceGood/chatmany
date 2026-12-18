@@ -1,3 +1,5 @@
+[Тест 2 · Low Tide](LowTide/) · [План запуска и сравнения](Launch.md)
+
 # Flight 237 · Episode 1
 **Every Human Disappeared Except One Airline Pilot**  
 Англоязычный фантастический триллер · 09:00 · 16:9 · 72 плана
