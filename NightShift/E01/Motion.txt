@@ -1,0 +1,20 @@
+Duck · Art/Duck.png
+Preserve the original auditorium image. The man looks slightly higher and gives a small proud smile. Keep the paper duck and its stick completely still. Locked camera, clean flat cel shadows, one silent shot.
+
+Vic · Art/Vic.png
+The teacher holds the clipboard still. His raised eyebrow settles and his eyes flick briefly down toward the roster, then back to screen right. Fixed camera. Preserve the single gold duck pin, charcoal tie, silhouette and ink lines. Quiet room tone, no speech.
+
+Nia · Art/Nia.png
+The adult student holds still for a beat, blinks once, then tilts her head slightly toward screen left in disbelief. Keep the orange barrette fixed. Locked camera, consistent drawing, quiet room tone.
+
+Proud · Art/Vic.png
+The teacher gives one very small slow nod of genuine respect, eyes on screen right. Keep both hands still on the clipboard. No talking, no camera movement, no changes to clothing or expression design.
+
+DuckReturn · Art/DuckReturn.png
+The woman meets someone’s eyes above screen left. The corners of her mouth lift slightly, then hold. Keep the duck silhouette, barrette, shoulders and camera still. Clean flat cel shading, no speech.
+
+DuckSide · after generating a still
+The man turns his eyes to his neighbor and leans over a few centimeters. His shoulders turn away from the stage. Keep the paper duck rigid and the seating still. Locked frame.
+
+Door · after generating a still
+At the edge of the stage, the teacher scans the dark seating, stops on a point low to screen right and lets out a small breath. One quiet beat, no dialogue.
