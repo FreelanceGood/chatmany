@@ -1,0 +1,220 @@
+01 | 00:00–00:06 | LTX | 6s
+Daniel: There were two hundred and thirty-seven people on this plane besides me.
+
+02 | 00:06–00:12 | LTX | 6s
+Daniel: I was gone for forty seconds.
+
+03 | 00:12–00:18 | MiniMax | 6s
+Daniel: I came back with two coffees.
+
+04 | 00:18–00:24 | LTX | 6s
+Daniel: One was for my first officer, Claire.
+
+05 | 00:24–00:34 | MiniMax | 10s
+Daniel: If you’re hearing this on the company recorder, this is Captain Daniel Reed. Flight two thirty-seven.
+
+06 | 00:34–00:40 | LTX | 6s
+Daniel: I’m going to leave this running.
+
+07 | 00:40–00:50 | MiniMax | 10s
+Daniel: Center, Flight two thirty-seven. We have a medical emergency. Can you hear me?
+
+08 | 00:50–01:00 | LTX | 10s
+Daniel: I tried the crew off our right wing. They’d been chatting about the score all night.
+
+09 | 01:00–01:10 | MiniMax | 10s
+Daniel: Hello? Anyone back here?
+
+10 | 01:10–01:20 | LTX | 10s
+Daniel: The girl in fourteen A made me check his seat belt before takeoff.
+
+11 | 01:20–01:26 | LTX | 6s
+Daniel: She said he was a nervous flyer.
+
+12 | 01:26–01:32 | LTX | 6s
+—
+
+13 | 01:32–01:38 | LTX | 6s
+Daniel: For a second I thought I saw somebody move.
+
+14 | 01:38–01:48 | MiniMax | 10s
+Daniel: Just the drinks cart. The brake was off.
+
+15 | 01:48–01:54 | LTX | 6s
+—
+
+16 | 01:54–02:00 | MiniMax | 6s
+Daniel: Then I smelled smoke. I checked the galley twice before I looked outside.
+
+17 | 02:00–02:10 | MiniMax | 10s
+Daniel: We were crossing the coast. I knew that bend in the river.
+
+18 | 02:10–02:16 | LTX | 6s
+Daniel: From up there, rush hour looked about right.
+
+19 | 02:16–02:22 | LTX | 6s
+Daniel: Except the lights changed, and nobody moved.
+
+20 | 02:22–02:28 | LTX | 6s
+—
+
+21 | 02:28–02:38 | MiniMax | 10s
+Daniel: Two fires by the harbor. No sirens on the emergency band.
+
+22 | 02:38–02:44 | LTX | 6s
+Daniel: I tried London. New York. Even the fishing boats.
+
+23 | 02:44–02:50 | MiniMax | 6s
+Daniel: That’s when I heard a phone ringing.
+
+24 | 02:50–03:00 | LTX | 10s
+Daniel: It would ring twice, stop, then start all over again.
+
+25 | 03:00–03:06 | LTX | 6s
+Daniel: Fourteen A.
+
+26 | 03:06–03:12 | LTX | 6s
+Daniel: I almost let it go to voicemail.
+
+27 | 03:12–03:18 | LTX | 6s
+Daniel: Then I saw the name.
+
+28 | 03:18–03:28 | MiniMax | 10s
+Daniel: Hello?
+Double: Daniel, listen carefully. Whatever you do, do not land the plane.
+
+29 | 03:28–03:34 | LTX | 6s
+Daniel: Who is this?
+
+30 | 03:34–03:40 | LTX | 6s
+Double: Check the back of the fox’s ear. The white one.
+
+31 | 03:40–03:50 | LTX | 10s
+Double: Two black stitches. You sewed it up with the kit from the hotel. Remember?
+
+32 | 03:50–04:00 | MiniMax | 10s
+Daniel: I stuck my thumb. She gave me a dinosaur bandage.
+Double: You’re still wearing it.
+
+33 | 04:00–04:06 | LTX | 6s
+Daniel: I hadn’t told Claire about that.
+
+34 | 04:06–04:16 | MiniMax | 10s
+Daniel: Where are you calling from?
+Double: Left seat. Same as you. Only I’ve got Claire.
+
+35 | 04:16–04:22 | LTX | 6s
+Claire: Dan, who are you talking to?
+
+36 | 04:22–04:28 | LTX | 6s
+Daniel: Claire? Claire, can you hear me?
+
+37 | 04:28–04:38 | LTX | 10s
+Double: Every time you touch down, I lose forty seconds. Then I get another call from you.
+
+38 | 04:38–04:44 | LTX | 6s
+Daniel: How many calls?
+Double: I stopped counting.
+
+39 | 04:44–04:50 | LTX | 6s
+Daniel: I had enough fuel for one approach.
+
+40 | 04:50–05:00 | MiniMax | 10s
+Daniel: I could put her down at the coast. Or keep flying till the engines made the decision for me.
+
+41 | 05:00–05:06 | LTX | 6s
+Daniel: Traffic. Same altitude. Same flight number.
+
+42 | 05:06–05:16 | MiniMax | 10s
+Daniel: Out of the haze came our airplane. Even the paint was missing in the same place.
+
+43 | 05:16–05:22 | LTX | 6s
+Daniel: I did that in Denver. Long story.
+
+44 | 05:22–05:28 | LTX | 6s
+Daniel: There was a light in every window.
+
+45 | 05:28–05:38 | MiniMax | 10s
+Daniel: And faces. All those faces.
+
+46 | 05:38–05:48 | MiniMax | 10s
+Daniel: There she was. Fourteen A. She had him tucked under her chin.
+
+47 | 05:48–05:54 | LTX | 6s
+Daniel: So who was buckled into my plane?
+
+48 | 05:54–06:00 | MiniMax | 6s
+Daniel: The man in the left seat had a green bandage on his thumb.
+
+49 | 06:00–06:06 | MiniMax | 6s
+Daniel: I’d been asking where everybody went.
+
+50 | 06:06–06:12 | LTX | 6s
+Daniel: I should’ve asked where I went.
+
+51 | 06:12–06:18 | LTX | 6s
+Double: Claire’s got the cabin count. Two hundred and thirty-seven, plus me. Everyone’s here.
+
+52 | 06:18–06:28 | LTX | 10s
+Daniel: At three seventeen I stepped out for coffee. Did you?
+Double: Yeah. I came back and handed Claire hers.
+
+53 | 06:28–06:34 | LTX | 6s
+Daniel: I’d brought both cups back to the cockpit.
+
+54 | 06:34–06:44 | LTX | 10s
+Daniel: A second city. A second plane. And only one person got copied.
+
+55 | 06:44–06:54 | LTX | 10s
+Double: Stay over the water. Give us time to get clear.
+
+56 | 06:54–07:00 | MiniMax | 6s
+Girl: Captain? If you’re scared, squeeze his paw. That’s what I do.
+
+57 | 07:00–07:06 | LTX | 6s
+Daniel: I went back for him.
+
+58 | 07:06–07:12 | LTX | 6s
+Daniel: There was something hard inside.
+
+59 | 07:12–07:18 | LTX | 6s
+Toy: You can do it, Captain. Bring us home.
+
+60 | 07:18–07:28 | LTX | 10s
+Daniel: I knew that voice. I’d heard it on the phone a moment ago.
+
+61 | 07:28–07:34 | LTX | 6s
+Double: Daniel, please. We’re almost clear.
+
+62 | 07:34–07:44 | MiniMax | 10s
+Daniel: The left engine coughed. Then it caught again.
+
+63 | 07:44–07:54 | LTX | 10s
+Daniel: Claire, take his coffee away. In forty seconds he’s going to spill it.
+
+64 | 07:54–08:00 | LTX | 6s
+Daniel: I’m sorry, Dan. I’m bringing her in.
+
+65 | 08:00–08:06 | MiniMax | 6s
+—
+
+66 | 08:06–08:12 | LTX | 6s
+Daniel: I waited for the forty seconds to go missing.
+
+67 | 08:12–08:18 | LTX | 6s
+Daniel: But my watch kept ticking.
+
+68 | 08:18–08:28 | LTX | 10s
+Daniel: There wasn’t even anybody to tell me I’d parked at the wrong gate.
+
+69 | 08:28–08:34 | LTX | 6s
+PA: Welcome back, Captain Reed.
+
+70 | 08:34–08:44 | MiniMax | 10s
+PA: This was your one thousand two hundred and forty-seventh attempt.
+
+71 | 08:44–08:50 | LTX | 6s
+Toy: You can do it, Captain.
+
+72 | 08:50–09:00 | MiniMax | 10s
+Toy: Bring us home.
