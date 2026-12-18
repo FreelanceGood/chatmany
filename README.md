@@ -1,3 +1,5 @@
+[After Credits · сезон 2 · 20 глав и сборки на 10, 20 и 40 минут](AfterCredits/S02/)
+
 [After Credits · три серии оригинального аниме](AfterCredits/)
 
 [Тест 2 · Low Tide](LowTide/) · [План запуска и сравнения](Launch.md)

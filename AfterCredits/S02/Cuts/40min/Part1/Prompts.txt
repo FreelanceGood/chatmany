@@ -1,0 +1,719 @@
+001 | 00:00–00:10 | E01.01 | MiniMax | 10s
+Pan slowly across a shadow kneeling over a white chalk figure. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+002 | 00:10–00:20 | E01.02 | LTX | 10s
+Tight locked view of a clock with a cracked blue face. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+003 | 00:20–00:30 | E01.03 | MiniMax | 10s
+Low tracking view of Niko waving under a streetlamp. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+004 | 00:30–00:40 | E01.04 | LTX | 10s
+Gentle zoom into a black hand staying perfectly still. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+005 | 00:40–00:50 | E01.05 | MiniMax | 10s
+Steady lateral drift past a white glove floating in a rain barrel. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+006 | 00:50–01:00 | E01.06 | LTX | 10s
+Side-lit detail of a copper hair caught in a seam. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+007 | 01:00–01:10 | E01.07 | MiniMax | 10s
+Overhead tilt toward a copper-haired goalkeeper diving across a courtyard. Rin, 21, copper buzz cut, teal tracksuit. Setting: stone courtyard. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+008 | 01:10–01:20 | E01.08 | LTX | 10s
+Still centered frame on six balls bouncing out of a net. Setting: stone courtyard. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+009 | 01:20–01:30 | E01.09 | MiniMax | 10s
+Slow arc around two human shadows climbing a brick wall. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+010 | 01:30–01:40 | E01.10 | LTX | 10s
+Close insert of a dark fingertip marking a circle in soot. Setting: rainy market alley. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+011 | 01:40–01:50 | E01.11 | MiniMax | 10s
+Push toward Niko staring over flooded rooftops. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+012 | 01:50–02:00 | E01.12 | LTX | 10s
+Rack focus onto a second sun rising behind an arena. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+013 | 02:00–02:10 | E02.01 | MiniMax | 10s
+Low tracking view of a bright beam crossing a line of shirts. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+014 | 02:10–02:20 | E02.02 | LTX | 10s
+Gentle zoom into a blue sleeve hanging alone from a peg. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+015 | 02:20–02:30 | E02.03 | MiniMax | 10s
+Steady lateral drift past Mina placing three objects under a skylight. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+016 | 02:30–02:40 | E02.04 | LTX | 10s
+Side-lit detail of a real peach beside two ash rings. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+017 | 02:40–02:50 | E02.05 | MiniMax | 10s
+Overhead tilt toward a needle pulling thread through a sketch. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+018 | 02:50–03:00 | E02.06 | LTX | 10s
+Still centered frame on a patch of intact pencil shading. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+019 | 03:00–03:10 | E02.07 | LTX | 10s
+Slow arc around patchwork quilts unfurling across the alley. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+020 | 03:10–03:20 | E02.08 | LTX | 10s
+Close insert of neighbors knotting mismatched corners together. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+021 | 03:20–03:30 | E02.09 | MiniMax | 10s
+Push toward Mina crouching beside a translucent schoolboy. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+022 | 03:30–03:40 | E02.10 | LTX | 10s
+Rack focus onto a faint pencil line inside his wrist. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+023 | 03:40–03:50 | E02.11 | LTX | 10s
+Pan slowly across a boy in huge boots pointing across town. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+024 | 03:50–04:00 | E02.12 | LTX | 10s
+Tight locked view of a projector lens inside the false sun. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+025 | 04:00–04:10 | E03.01 | MiniMax | 10s
+Steady lateral drift past a plum van reversing up a spiral road. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+026 | 04:10–04:20 | E03.02 | LTX | 10s
+Side-lit detail of a gear lever tied down with shoelaces. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+027 | 04:20–04:30 | E03.03 | MiniMax | 10s
+Overhead tilt toward Sol steering through a tiny rear mirror. Sol, lanky mechanic, ginger sideburns, green jumpsuit. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+028 | 04:30–04:40 | E03.04 | LTX | 10s
+Still centered frame on a gearbox turning a rooftop sewing machine. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+029 | 04:40–04:50 | E03.05 | MiniMax | 10s
+Slow arc around a small passenger holding a street map upside down. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+030 | 04:50–05:00 | E03.06 | LTX | 10s
+Close insert of an enormous boot braced against the dashboard. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+031 | 05:00–05:10 | E03.07 | LTX | 10s
+Push toward a van skidding toward an unfinished road. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+032 | 05:10–05:20 | E03.08 | LTX | 10s
+Rack focus onto a graphite cliff ending in blank paper. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+033 | 05:20–05:30 | E03.09 | MiniMax | 10s
+Pan slowly across Sol lowering a plank across the gap. Sol, lanky mechanic, ginger sideburns, green jumpsuit. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+034 | 05:30–05:40 | E03.10 | LTX | 10s
+Tight locked view of a loose wheel rolling ahead alone. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+035 | 05:40–05:50 | E03.11 | LTX | 10s
+Low tracking view of a boy sketching a door onto a blank tower. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+036 | 05:50–06:00 | E03.12 | LTX | 10s
+Gentle zoom into a drawn brass knob turning outward. Setting: steep switchbacks below a blazing projector tower. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+037 | 06:00–06:10 | E04.01 | MiniMax | 10s
+Overhead tilt toward a wall of identical employee portraits. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+038 | 06:10–06:20 | E04.02 | LTX | 10s
+Still centered frame on twenty lunch tins stacked by a stool. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+039 | 06:20–06:30 | E04.03 | MiniMax | 10s
+Slow arc around Pip lifting a strip of amber film. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+040 | 06:30–06:40 | E04.04 | LTX | 10s
+Close insert of tiny boys waving from consecutive frames. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+041 | 06:40–06:50 | E04.05 | MiniMax | 10s
+Push toward a pedal spinning beneath an empty chair. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+042 | 06:50–07:00 | E04.06 | LTX | 10s
+Rack focus onto small shadows pushing a giant flywheel. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+043 | 07:00–07:10 | E04.07 | MiniMax | 10s
+Pan slowly across Pip tapping a spoon against a metal tin. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+044 | 07:10–07:20 | E04.08 | LTX | 10s
+Tight locked view of a row of feet slowing in sequence. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+045 | 07:20–07:30 | E04.09 | MiniMax | 10s
+Low tracking view of a lone silhouette still pedaling in flickering film. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+046 | 07:30–07:40 | E04.10 | LTX | 10s
+Gentle zoom into a pair of thick felt ear defenders. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+047 | 07:40–07:50 | E04.11 | MiniMax | 10s
+Steady lateral drift past a copper-haired goalkeeper crossing the bright courtyard. Rin, 21, copper buzz cut, teal tracksuit. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+048 | 07:50–08:00 | E04.12 | LTX | 10s
+Side-lit detail of a white ball balanced on a black shadow. Setting: projector booth with amber film reels. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+049 | 08:00–08:10 | E05.01 | MiniMax | 10s
+Slow arc around a black silhouette raising a triangular flag. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+050 | 08:10–08:20 | E05.02 | LTX | 10s
+Close insert of a chalk outline forming around a diving keeper. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+051 | 08:20–08:30 | E05.03 | MiniMax | 10s
+Push toward Rin lying motionless beside the goal. Rin, 21, copper buzz cut, teal tracksuit. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+052 | 08:30–08:40 | E05.04 | LTX | 10s
+Rack focus onto a tiny face leaning out of a film frame. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+053 | 08:40–08:50 | E05.05 | MiniMax | 10s
+Pan slowly across a crowd kneeling around an empty teal jersey. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+054 | 08:50–09:00 | E05.06 | LTX | 10s
+Tight locked view of a sunlit hole through the back of a tunic. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+055 | 09:00–09:10 | E05.07 | LTX | 10s
+Low tracking view of children embroidering a teal shirt. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+056 | 09:10–09:20 | E05.08 | LTX | 10s
+Gentle zoom into six crooked footballs stitched in white thread. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+057 | 09:20–09:30 | E05.09 | MiniMax | 10s
+Steady lateral drift past Rin sitting up surrounded by identical boys. Rin, 21, copper buzz cut, teal tracksuit. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+058 | 09:30–09:40 | E05.10 | LTX | 10s
+Side-lit detail of a dented lunch tin catching a tear. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+059 | 09:40–09:50 | E05.11 | LTX | 10s
+Overhead tilt toward a shadow leaving through an open goal. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+060 | 09:50–10:00 | E05.12 | LTX | 10s
+Still centered frame on a black hand returning a borrowed flag. Setting: white arena courtyard under an enormous projection lens. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+061 | 10:00–10:10 | E06.01 | MiniMax | 10s
+Push toward a yellow canary bursting out of a bread bag. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+062 | 10:10–10:20 | E06.02 | LTX | 10s
+Rack focus onto a tiny feather caught in a pastry. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+063 | 10:20–10:30 | E06.03 | MiniMax | 10s
+Pan slowly across the baker tearing a page off a calendar. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+064 | 10:30–10:40 | E06.04 | LTX | 10s
+Tight locked view of a date disappearing from an ink stamp. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+065 | 10:40–10:50 | E06.05 | MiniMax | 10s
+Low tracking view of Niko planting a warm roll in a stump. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+066 | 10:50–11:00 | E06.06 | LTX | 10s
+Gentle zoom into a pear sapling breaking through burnt bark. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+067 | 11:00–11:10 | E06.07 | MiniMax | 10s
+Steady lateral drift past a braided tailor closing her shop door. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+068 | 11:10–11:20 | E06.08 | LTX | 10s
+Side-lit detail of an untouched pear rolling down the steps. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+069 | 11:20–11:30 | E06.09 | MiniMax | 10s
+Overhead tilt toward two small children sheltering at a bus stop. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+070 | 11:30–11:40 | E06.10 | LTX | 10s
+Still centered frame on a wet adoption envelope tucked under a coat. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+071 | 11:40–11:50 | E06.11 | MiniMax | 10s
+Slow arc around the baker locking a polished empty display. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+072 | 11:50–12:00 | E06.12 | LTX | 10s
+Close insert of a single crumb glowing under glass. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+073 | 12:00–12:10 | E07.01 | MiniMax | 10s
+Pan slowly across a yellow canary perched on Niko’s shoulder. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+074 | 12:10–12:20 | E07.02 | LTX | 10s
+Tight locked view of water dripping off one side of an umbrella. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+075 | 12:20–12:30 | E07.03 | LTX | 10s
+Low tracking view of a brass cage revolving on a hook. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+076 | 12:30–12:40 | E07.04 | LTX | 10s
+Gentle zoom into a small scale balancing a feather and a seed. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+077 | 12:40–12:50 | E07.05 | MiniMax | 10s
+Steady lateral drift past a dealer offering an empty yellow eggshell. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+078 | 12:50–13:00 | E07.06 | MiniMax | 10s
+Side-lit detail of Niko pushing the cage away. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: rainy market of canvas awnings and brass cages. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+079 | 13:00–13:10 | E07.07 | LTX | 10s
+Overhead tilt toward a canary threading through a crowd of umbrellas. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+080 | 13:10–13:20 | E07.08 | LTX | 10s
+Still centered frame on an abandoned bus stop beneath a pear tree. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+081 | 13:20–13:30 | E07.09 | MiniMax | 10s
+Slow arc around Mina following a bird through silver rain. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+082 | 13:30–13:40 | E07.10 | LTX | 10s
+Close insert of a bent umbrella opening over two heads. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+083 | 13:40–13:50 | E07.11 | LTX | 10s
+Push toward a midnight coach pulling up to the curb. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+084 | 13:50–14:00 | E07.12 | LTX | 10s
+Rack focus onto a calendar page behind a misty windshield. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+085 | 14:00–14:10 | E08.01 | MiniMax | 10s
+Low tracking view of Mina boarding a coach full of clocks. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+086 | 14:10–14:20 | E08.02 | LTX | 10s
+Gentle zoom into two crescent holes punched into a ticket. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+087 | 14:20–14:30 | E08.03 | LTX | 10s
+Steady lateral drift past a wedding cake tumbling past the window. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+088 | 14:30–14:40 | E08.04 | LTX | 10s
+Side-lit detail of a bride scooping frosting with both hands. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+089 | 14:40–14:50 | E08.05 | MiniMax | 10s
+Overhead tilt toward the coach pausing beside two children in rain. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+090 | 14:50–15:00 | E08.06 | LTX | 10s
+Still centered frame on a brass countdown dial under the glass. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+091 | 15:00–15:10 | E08.07 | LTX | 10s
+Slow arc around a small boy tracing fog on a bus window. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+092 | 15:10–15:20 | E08.08 | LTX | 10s
+Close insert of a fingertip drawing a question mark. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+093 | 15:20–15:30 | E08.09 | MiniMax | 10s
+Push toward two children disappearing down a wet avenue. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+094 | 15:30–15:40 | E08.10 | LTX | 10s
+Rack focus onto a family photograph still showing a vase. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+095 | 15:40–15:50 | E08.11 | MiniMax | 10s
+Pan slowly across Mina unfolding her own note beside the driver. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+096 | 15:50–16:00 | E08.12 | LTX | 10s
+Tight locked view of a small sketch of a burning bakery. Setting: midnight coach with green velvet seats. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+097 | 16:00–16:10 | E09.01 | MiniMax | 10s
+Steady lateral drift past a coach door opening into a flour cellar. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+098 | 16:10–16:20 | E09.02 | LTX | 10s
+Side-lit detail of smoke escaping a stitched flour sack. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+099 | 16:20–16:30 | E09.03 | LTX | 10s
+Overhead tilt toward workers crawling out among sacks of grain. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+100 | 16:30–16:40 | E09.04 | LTX | 10s
+Still centered frame on a punch clock spitting burnt cards. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+101 | 16:40–16:50 | E09.05 | MiniMax | 10s
+Slow arc around Mina showing a tiny jar of rising dough. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+102 | 16:50–17:00 | E09.06 | LTX | 10s
+Close insert of a single bubble cradling a sleeping figure. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+103 | 17:00–17:10 | E09.07 | MiniMax | 10s
+Push toward the baker hiding behind a ledger. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+104 | 17:10–17:20 | E09.08 | LTX | 10s
+Rack focus onto a yellow feather pinned across many pages. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+105 | 17:20–17:30 | E09.09 | MiniMax | 10s
+Pan slowly across a row of aprons dropping onto a tiled floor. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+106 | 17:30–17:40 | E09.10 | LTX | 10s
+Tight locked view of a wooden spoon tapping a copper pipe. Setting: smoky bakery kitchen with copper pipes. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+107 | 17:40–17:50 | E09.11 | LTX | 10s
+Low tracking view of a pear tree shedding luminous leaves. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+108 | 17:50–18:00 | E09.12 | LTX | 10s
+Gentle zoom into a fading canary asleep in a warm palm. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+109 | 18:00–18:10 | E10.01 | MiniMax | 10s
+Overhead tilt toward Mina cutting a ticket into narrow strips. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: bakery roof overlooking a rainwashed bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+110 | 18:10–18:20 | E10.02 | LTX | 10s
+Still centered frame on tiny paper scraps circling a jar of starter. Setting: bakery roof overlooking a rainwashed bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+111 | 18:20–18:30 | E10.03 | LTX | 10s
+Slow arc around a plum van opening its rear doors. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+112 | 18:30–18:40 | E10.04 | MiniMax | 10s
+Close insert of a mechanic handing out a mop and a drill. Sol, lanky mechanic, ginger sideburns, green jumpsuit. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+113 | 18:40–18:50 | E10.05 | MiniMax | 10s
+Push toward the baker reclining in a dentist chair. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: bakery roof overlooking a rainwashed bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+114 | 18:50–19:00 | E10.06 | LTX | 10s
+Rack focus onto a nervous smile reflected in a dental mirror. Setting: bakery roof overlooking a rainwashed bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+115 | 19:00–19:10 | E10.07 | MiniMax | 10s
+Pan slowly across Niko planting a pear seed in dark earth. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+116 | 19:10–19:20 | E10.08 | LTX | 10s
+Tight locked view of two small hands patting down the soil. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+117 | 19:20–19:30 | E10.09 | MiniMax | 10s
+Low tracking view of Mina hanging a blank frame on a wall. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+118 | 19:30–19:40 | E10.10 | LTX | 10s
+Gentle zoom into a vase still visible in the old portrait. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+119 | 19:40–19:50 | E10.11 | LTX | 10s
+Steady lateral drift past two young adults posing at a rainy bus stop. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+120 | 19:50–20:00 | E10.12 | LTX | 10s
+Side-lit detail of a crooked umbrella uncovering one wet shoulder. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+121 | 20:00–20:10 | E11.01 | MiniMax | 10s
+Slow arc around Rin holding six footballs under his arms. Rin, 21, copper buzz cut, teal tracksuit. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+122 | 20:10–20:20 | E11.02 | LTX | 10s
+Close insert of a gold medal being used as a bottle opener. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+123 | 20:20–20:30 | E11.03 | LTX | 10s
+Push toward six empty jerseys hanging on a fence. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+124 | 20:30–20:40 | E11.04 | LTX | 10s
+Rack focus onto a ribbon around a demolition hammer. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+125 | 20:40–20:50 | E11.05 | MiniMax | 10s
+Pan slowly across identical small boys queuing with lunch tins. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+126 | 20:50–21:00 | E11.06 | LTX | 10s
+Tight locked view of a dented tin used as a shin guard. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+127 | 21:00–21:10 | E11.07 | LTX | 10s
+Low tracking view of eleven boys chasing a single rolling orange. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+128 | 21:10–21:20 | E11.08 | LTX | 10s
+Gentle zoom into a scout hiding a bag of citrus fruit. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+129 | 21:20–21:30 | E11.09 | MiniMax | 10s
+Steady lateral drift past Rin presenting a thick team sheet. Rin, 21, copper buzz cut, teal tracksuit. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+130 | 21:30–21:40 | E11.10 | LTX | 10s
+Side-lit detail of a red stamp landing eleven times. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+131 | 21:40–21:50 | E11.11 | LTX | 10s
+Overhead tilt toward boys painting names onto sky blue jerseys. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+132 | 21:50–22:00 | E11.12 | LTX | 10s
+Still centered frame on one blank jersey folded under a bench. Setting: abandoned football field inside a stone ring. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+133 | 22:00–22:10 | E12.01 | MiniMax | 10s
+Push toward a tall goalkeeper diving before a small boy kicks. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+134 | 22:10–22:20 | E12.02 | LTX | 10s
+Rack focus onto a net rippling before the ball arrives. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+135 | 22:20–22:30 | E12.03 | LTX | 10s
+Pan slowly across a goalkeeper pulling off yellow mitts. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+136 | 22:30–22:40 | E12.04 | LTX | 10s
+Tight locked view of a dragonfly reflected twice in a visor. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+137 | 22:40–22:50 | E12.05 | MiniMax | 10s
+Low tracking view of Taya tossing a coin into the twilight. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+138 | 22:50–23:00 | E12.06 | LTX | 10s
+Gentle zoom into a copper coin landing on its edge. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+139 | 23:00–23:10 | E12.07 | MiniMax | 10s
+Steady lateral drift past Pip drawing a square in damp mud. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+140 | 23:10–23:20 | E12.08 | LTX | 10s
+Side-lit detail of two sticks crossing inside a chalk box. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+141 | 23:20–23:30 | E12.09 | MiniMax | 10s
+Overhead tilt toward Taya staring at her own empty goal. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+142 | 23:30–23:40 | E12.10 | LTX | 10s
+Still centered frame on yellow gloves sinking into long grass. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+143 | 23:40–23:50 | E12.11 | LTX | 10s
+Slow arc around a keeper whispering through a chain fence. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+144 | 23:50–24:00 | E12.12 | LTX | 10s
+Close insert of a shadow of an ambulance crossing the net. Setting: riverside practice nets at dusk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+145 | 24:00–24:10 | E13.01 | MiniMax | 10s
+Pan slowly across Rin lying on the pavement laughing. Rin, 21, copper buzz cut, teal tracksuit. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+146 | 24:10–24:20 | E13.02 | LTX | 10s
+Tight locked view of a tiny orange lodged inside a trophy. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+147 | 24:20–24:30 | E13.03 | LTX | 10s
+Low tracking view of a promoter stepping out of a gold ambulance. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+148 | 24:30–24:40 | E13.04 | LTX | 10s
+Gentle zoom into a contract resting on a stretcher. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+149 | 24:40–24:50 | E13.05 | MiniMax | 10s
+Steady lateral drift past Rin rolling out a ribbon of fine print. Rin, 21, copper buzz cut, teal tracksuit. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+150 | 24:50–25:00 | E13.06 | LTX | 10s
+Side-lit detail of an ivory boxing glove embossed in wax. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+151 | 25:00–25:10 | E13.07 | MiniMax | 10s
+Overhead tilt toward Rin spinning a medal on his fingertip. Rin, 21, copper buzz cut, teal tracksuit. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+152 | 25:10–25:20 | E13.08 | LTX | 10s
+Still centered frame on an open bottle beside a trembling hand. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+153 | 25:20–25:30 | E13.09 | MiniMax | 10s
+Slow arc around eleven boys surrounding a gold stretcher. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+154 | 25:30–25:40 | E13.10 | LTX | 10s
+Close insert of a lunch tin full of handwritten offers. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+155 | 25:40–25:50 | E13.11 | LTX | 10s
+Push toward a promoter pointing to an empty scoreboard. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+156 | 25:50–26:00 | E13.12 | LTX | 10s
+Rack focus onto a black pen balanced above a signature line. Setting: ambulance bay next to a stadium. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+157 | 26:00–26:10 | E14.01 | MiniMax | 10s
+Low tracking view of a lunch tin snapping shut on a black pen. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+158 | 26:10–26:20 | E14.02 | LTX | 10s
+Gentle zoom into blue boots marching through a tunnel. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+159 | 26:20–26:30 | E14.03 | LTX | 10s
+Steady lateral drift past oranges tumbling across the center circle. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+160 | 26:30–26:40 | E14.04 | LTX | 10s
+Side-lit detail of nine reserve boys catching fruit in blankets. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+161 | 26:40–26:50 | E14.05 | MiniMax | 10s
+Overhead tilt toward Taya in yellow gloves stopping a volley. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+162 | 26:50–27:00 | E14.06 | LTX | 10s
+Still centered frame on a ball spinning against one fingertip. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+163 | 27:00–27:10 | E14.07 | MiniMax | 10s
+Slow arc around Pip tying his laces near the penalty spot. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+164 | 27:10–27:20 | E14.08 | LTX | 10s
+Close insert of a goalkeeper looking over her own shoulder. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+165 | 27:20–27:30 | E14.09 | MiniMax | 10s
+Push toward Pip kicking the ball sharply toward the stands. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+166 | 27:30–27:40 | E14.10 | LTX | 10s
+Rack focus onto a heavy board falling into an empty row. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+167 | 27:40–27:50 | E14.11 | MiniMax | 10s
+Pan slowly across Taya handing Pip a brass stadium key. Pip, 9, dark bowl cut, large tan boots, blue jersey. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+168 | 27:50–28:00 | E14.12 | LTX | 10s
+Tight locked view of a ticket tucked through the key ring. Setting: packed riverside stadium with hand-painted banners. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+169 | 28:00–28:10 | E15.01 | MiniMax | 10s
+Steady lateral drift past Sol unfolding a deed over the van hood. Sol, lanky mechanic, ginger sideburns, green jumpsuit. Setting: demolition site by a willow-lined canal. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+170 | 28:10–28:20 | E15.02 | LTX | 10s
+Side-lit detail of an ink boundary tracing an empty rectangle. Setting: demolition site by a willow-lined canal. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+171 | 28:20–28:30 | E15.03 | LTX | 10s
+Overhead tilt toward neighbors rolling turf into green spirals. Setting: demolition site by a willow-lined canal. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+172 | 28:30–28:40 | E15.04 | LTX | 10s
+Still centered frame on white chalk stripes curling into a roll. Setting: demolition site by a willow-lined canal. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+173 | 28:40–28:50 | E15.05 | MiniMax | 10s
+Slow arc around a convoy of turf carts crossing town. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+174 | 28:50–29:00 | E15.06 | LTX | 10s
+Close insert of a rolled goal net tied to a roof rack. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+175 | 29:00–29:10 | E15.07 | LTX | 10s
+Push toward flat cargo barges lining up on the canal. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+176 | 29:10–29:20 | E15.08 | LTX | 10s
+Rack focus onto a mooring rope tightening around a bollard. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+177 | 29:20–29:30 | E15.09 | MiniMax | 10s
+Pan slowly across Taya lacing bright red boots on a barge. Taya, 20, tall goalkeeper, black bob, emerald jersey, yellow gloves. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+178 | 29:30–29:40 | E15.10 | LTX | 10s
+Tight locked view of yellow gloves hanging from the crossbar. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+179 | 29:40–29:50 | E15.11 | LTX | 10s
+Low tracking view of a white football flying through a blue sky. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+180 | 29:50–30:00 | E15.12 | LTX | 10s
+Gentle zoom into a tiny crack spreading through painted clouds. Setting: riverside field. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+181 | 30:00–30:10 | E16.01 | MiniMax | 10s
+Overhead tilt toward Niko standing among suspended raindrops. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+182 | 30:10–30:20 | E16.02 | LTX | 10s
+Still centered frame on a football frozen above a canal. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+183 | 30:20–30:30 | E16.03 | MiniMax | 10s
+Slow arc around Niko threading through motionless players. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+184 | 30:30–30:40 | E16.04 | LTX | 10s
+Close insert of a gold crescent trembling on a cuff. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+185 | 30:40–30:50 | E16.05 | MiniMax | 10s
+Push toward Niko pulling a tailor through suspended mist. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+186 | 30:50–31:00 | E16.06 | LTX | 10s
+Rack focus onto two hands knotting gold thread. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+187 | 31:00–31:10 | E16.07 | LTX | 10s
+Pan slowly across two figures arranging jerseys across green turf. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+188 | 31:10–31:20 | E16.08 | LTX | 10s
+Tight locked view of a giant question mark made of blue cloth. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+189 | 31:20–31:30 | E16.09 | MiniMax | 10s
+Low tracking view of a ball descending through a rip in the clouds. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+190 | 31:30–31:40 | E16.10 | LTX | 10s
+Gentle zoom into a wet paper note stuck to leather. Setting: floating football pitch beneath a cracked painted sky. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+191 | 31:40–31:50 | E16.11 | LTX | 10s
+Steady lateral drift past a tailor opening a tiny stitched notebook. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+192 | 31:50–32:00 | E16.12 | LTX | 10s
+Side-lit detail of matching loops on two grocery lists. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+193 | 32:00–32:10 | E17.01 | MiniMax | 10s
+Slow arc around Mina lifting a speaking horn toward the ceiling. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+194 | 32:10–32:20 | E17.02 | LTX | 10s
+Close insert of a cassette turning behind translucent glass. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+195 | 32:20–32:30 | E17.03 | LTX | 10s
+Push toward a huge cassette case pressed against the sky. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+196 | 32:30–32:40 | E17.04 | LTX | 10s
+Rack focus onto a faded picture of two children in rain. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+197 | 32:40–32:50 | E17.05 | MiniMax | 10s
+Pan slowly across an empty armchair beside a glowing television. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+198 | 32:50–33:00 | E17.06 | LTX | 10s
+Tight locked view of a worn cassette with a strip of red tape. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+199 | 33:00–33:10 | E17.07 | MiniMax | 10s
+Low tracking view of Mina holding a thread over a rotating spool. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+200 | 33:10–33:20 | E17.08 | LTX | 10s
+Gentle zoom into a thin band of bare plastic approaching. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+201 | 33:20–33:30 | E17.09 | MiniMax | 10s
+Steady lateral drift past two siblings arguing under a metal horn. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+202 | 33:30–33:40 | E17.10 | LTX | 10s
+Side-lit detail of a finger hovering over a square button. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+203 | 33:40–33:50 | E17.11 | LTX | 10s
+Overhead tilt toward a red light blinking on an empty microphone. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+204 | 33:50–34:00 | E17.12 | LTX | 10s
+Still centered frame on a spoon vibrating against a kitchen pot. Setting: attic studio facing a luminous window. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+205 | 34:00–34:10 | E18.01 | MiniMax | 10s
+Push toward an elderly writer dropping a pencil. Writer, silver braid, brown vest and round glasses. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+206 | 34:10–34:20 | E18.02 | LTX | 10s
+Rack focus onto a red recording lamp reflected in glasses. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+207 | 34:20–34:30 | E18.03 | LTX | 10s
+Pan slowly across a reel deck spinning beside a toy kitchen. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+208 | 34:30–34:40 | E18.04 | LTX | 10s
+Tight locked view of two wooden dolls under a paper umbrella. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+209 | 34:40–34:50 | E18.05 | MiniMax | 10s
+Low tracking view of a small boy whispering into a copper microphone. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+210 | 34:50–35:00 | E18.06 | LTX | 10s
+Gentle zoom into a red pencil sketching a tiny front door. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+211 | 35:00–35:10 | E18.07 | LTX | 10s
+Steady lateral drift past a kitchen drawing with an empty chair. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+212 | 35:10–35:20 | E18.08 | LTX | 10s
+Side-lit detail of a waveform reflected in a metal spoon. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+213 | 35:20–35:30 | E18.09 | MiniMax | 10s
+Overhead tilt toward the writer pulling a drawer from a sound desk. Writer, silver braid, brown vest and round glasses. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+214 | 35:30–35:40 | E18.10 | LTX | 10s
+Still centered frame on a tiny silver key inside a spool. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+215 | 35:40–35:50 | E18.11 | LTX | 10s
+Slow arc around a miniature door opening onto black velvet. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+216 | 35:50–36:00 | E18.12 | LTX | 10s
+Close insert of ripples spreading across a cold cup of tea. Setting: dusty recording booth behind the attic. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+217 | 36:00–36:10 | E19.01 | MiniMax | 10s
+Pan slowly across Sol on a van roof waving a loudspeaker. Sol, lanky mechanic, ginger sideburns, green jumpsuit. Setting: canal streets wired with copper microphones. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+218 | 36:10–36:20 | E19.02 | LTX | 10s
+Tight locked view of copper cables unspooling into side streets. Setting: canal streets wired with copper microphones. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+219 | 36:20–36:30 | E19.03 | MiniMax | 10s
+Low tracking view of Mina arranging microphones beside a stove. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+220 | 36:30–36:40 | E19.04 | LTX | 10s
+Gentle zoom into a small spoon knocking twice on iron. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+221 | 36:40–36:50 | E19.05 | MiniMax | 10s
+Steady lateral drift past a single wheel rolling over uneven stones. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+222 | 36:50–37:00 | E19.06 | LTX | 10s
+Side-lit detail of rain beating against a bent umbrella. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+223 | 37:00–37:10 | E19.07 | LTX | 10s
+Overhead tilt toward a single needle jumping off a recording dial. Setting: studio desk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+224 | 37:10–37:20 | E19.08 | LTX | 10s
+Still centered frame on a copper wire snapping under strain. Setting: studio desk. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+225 | 37:20–37:30 | E19.09 | MiniMax | 10s
+Slow arc around Pip conducting from a stack of lunch tins. Pip, 9, dark bowl cut, large tan boots, blue jersey. Setting: canal streets wired with copper microphones. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+226 | 37:30–37:40 | E19.10 | LTX | 10s
+Close insert of neighbors clapping in staggered waves. Setting: canal streets wired with copper microphones. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+227 | 37:40–37:50 | E19.11 | LTX | 10s
+Push toward a recorder glowing in a dark living room. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+228 | 37:50–38:00 | E19.12 | LTX | 10s
+Rack focus onto a final loop of tape slipping free. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+229 | 38:00–38:10 | E20.01 | MiniMax | 10s
+Low tracking view of Niko facing a vanishing kitchen wall. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+230 | 38:10–38:20 | E20.02 | LTX | 10s
+Gentle zoom into a red soup bowl trembling at the table edge. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+231 | 38:20–38:30 | E20.03 | MiniMax | 10s
+Steady lateral drift past Niko rehearsing before an empty window. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+232 | 38:30–38:40 | E20.04 | LTX | 10s
+Side-lit detail of a paper crown crumpling in his fist. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+233 | 38:40–38:50 | E20.05 | MiniMax | 10s
+Overhead tilt toward Mina sliding a red bowl across a bare table. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+234 | 38:50–39:00 | E20.06 | LTX | 10s
+Still centered frame on two hands catching a warm ceramic rim. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+235 | 39:00–39:10 | E20.07 | MiniMax | 10s
+Slow arc around Niko pulling out a fourth chair. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+236 | 39:10–39:20 | E20.08 | LTX | 10s
+Close insert of an empty chair beside a glowing microphone. Setting: canal kitchen dissolving into warm white light. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+237 | 39:20–39:30 | E20.09 | MiniMax | 10s
+Push toward a dark television reflecting a seated man. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+238 | 39:30–39:40 | E20.10 | LTX | 10s
+Rack focus onto a black cat curling beside a spinning recorder. Setting: television room. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+239 | 39:40–39:50 | E20.11 | LTX | 10s
+Pan slowly across sunrise over a city sketched in golden sound waves. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+
+240 | 39:50–40:00 | E20.12 | LTX | 10s
+Tight locked view of a fourth red bowl steaming beside an open window. Setting: canal skyline. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.

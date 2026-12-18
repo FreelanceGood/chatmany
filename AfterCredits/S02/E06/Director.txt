@@ -1,0 +1,47 @@
+001 | 00:00–00:10 | E06.01 | MiniMax | 10s
+Push toward a yellow canary bursting out of a bread bag. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — The bakery on your street is selling extra lives. You know because the canary you buried last winter just stole your breakfast.
+
+002 | 00:10–00:20 | E06.02 | LTX | 10s
+Rack focus onto a tiny feather caught in a pastry. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — It remembers the trick with the sugar jar. It also remembers exactly where to bite you.
+
+003 | 00:20–00:30 | E06.03 | MiniMax | 10s
+Pan slowly across the baker tearing a page off a calendar. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — The baker charges one morning per roll. He says most people pay with a Monday and never feel a thing.
+
+004 | 00:30–00:40 | E06.04 | LTX | 10s
+Tight locked view of a date disappearing from an ink stamp. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — You ask which Monday. He looks at the queue curling round the block and asks you to keep moving.
+
+005 | 00:40–00:50 | E06.05 | MiniMax | 10s
+Low tracking view of Niko planting a warm roll in a stump. Niko, 19, brown skin, black curls, cobalt coat with gold crescent cuff. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — You buy back the pear tree outside Mina’s shop. You pay with a rainy morning spent waiting for a bus.
+
+006 | 00:50–01:00 | E06.06 | LTX | 10s
+Gentle zoom into a pear sapling breaking through burnt bark. Setting: narrow street in sunlight. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — By lunch the branches are heavy with fruit. Mina walks past you without saying hello.
+
+007 | 01:00–01:10 | E06.07 | MiniMax | 10s
+Steady lateral drift past a braided tailor closing her shop door. Mina, 17, dark twin braids, brown skin, ochre overalls, violet scarf. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — She asks if you need a coat altered. You say you’re her brother. She politely recommends a doctor.
+
+008 | 01:10–01:20 | E06.08 | LTX | 10s
+Side-lit detail of an untouched pear rolling down the steps. Setting: tailor workshop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — On her wall there’s a family portrait. Your seat at the kitchen table belongs to a vase.
+
+009 | 01:20–01:30 | E06.09 | MiniMax | 10s
+Overhead tilt toward two small children sheltering at a bus stop. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — You were both adopted. That rainy morning was the first time you met. She shared her umbrella.
+
+010 | 01:30–01:40 | E06.10 | LTX | 10s
+Still centered frame on a wet adoption envelope tucked under a coat. Setting: riverside bus stop. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — You spent thirteen years telling her she held it crooked. Now you’d give anything for a wet shoulder.
+
+011 | 01:40–01:50 | E06.11 | MiniMax | 10s
+Slow arc around the baker locking a polished empty display. Baker, middle aged, broad face, flour-dusted burgundy apron. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — You run back for a refund. Somebody’s already bought the memory. He can tell you exactly who.
+
+012 | 01:50–02:00 | E06.12 | LTX | 10s
+Close insert of a single crumb glowing under glass. Setting: warm basement bakery with a blue oven. Original 2D fantasy anime, fine ink outlines on textured paper, cel shading, amber rim light and deep indigo shadows, subtle environmental motion, stable anatomy, single continuous 16:9 shot, no lettering or logos.
+VO — The canary hops onto the counter and calls you by a nickname only Mina knew.
