@@ -1,0 +1,25 @@
+Ben / Бен
+E10.01  My mother died eight years ago. Yesterday she told me to watch my step.
+E10.03  How many stops are changing?
+E10.06  You sound like a hostage ordering lunch.
+E10.09  I was thirty. In my defense it was a long recording.
+E10.11  Just the chair, please.
+E10.12  Please keep your feet off the seats.
+E10.14  I've had years of supervision.
+
+Ruth / Рут
+E10.02  She recorded the route in ninety-eight. We're replacing the announcements on Monday.
+E10.10  I can request a copy for you. Which stops?
+
+Dev / Дев
+E10.04  All the names. Even the cemetery got a sponsor.
+
+Vic / Вик
+E10.05  Next stop, Market Street.
+E10.13  Very convincing.
+
+Nia / Ния
+E10.07  Wait. After the bell. There's a chair, and then she says something.
+
+Archive / Мама Бена, архив
+E10.08  Ben, take your feet off that chair.

@@ -1,0 +1,24 @@
+Vic / Вик
+E03.01  That's my voice.
+E03.03  That's my divorce too.
+E03.05  Lunch. The deluxe one. I got a pickle.
+E03.09  Cough if you're human.
+E03.11  That was beautifully off script.
+E03.17  Whatever the person wants to say after you shut up.
+
+Returns / Голос возврата
+E03.02  I'm sorry you feel that way.
+E03.07  I'm sorry you feel that way.
+E03.10  I can't go off script. They dock my bonus.
+E03.15  Oh, I love you.
+
+Nia / Ния
+E03.04  What did they pay you?
+E03.08  Great. They put you on the phone too.
+E03.13  So just swap?
+E03.16  What goes on line six?
+
+Lou / Лу
+E03.06  It wants the right shoe. If I had that we wouldn't be dating this machine.
+E03.12  My neighbor got two rights. We ordered together.
+E03.14  They're hideous. Now I can return them properly.
