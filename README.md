@@ -1,3 +1,5 @@
+[ComfyUI · RTX 4080, аренда GPU, LTX и MiniMax H3](StudioGPU/)
+
 [What If · 20 самостоятельных историй, варианты начала и 5 сборок](WhatIf20/)
 
 [After Credits · сезон 2 · 20 глав и сборки на 10, 20 и 40 минут](AfterCredits/S02/)
