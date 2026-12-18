@@ -1,3 +1,5 @@
+[After Credits · три серии оригинального аниме](AfterCredits/)
+
 [Тест 2 · Low Tide](LowTide/) · [План запуска и сравнения](Launch.md)
 
 # Flight 237 · Episode 1
